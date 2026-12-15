@@ -1,0 +1,16 @@
+[2026-12-15 01:52:53] [WARNING] rf-detr - Checkpoint has 1 classes but model is configured for 90. Using checkpoint class count (1). Pass num_classes=1 to suppress this warning.
+[2026-12-15 01:52:53] [WARNING] rf-detr - Model is not optimized for inference. Latency may be higher than expected. Create predictor = native_model.inference(...) and use predictor.predict(...). For a checkpoint, first load native_model = RFDETR.from_checkpoint(...).
+[1/14] MVI_1469_VIS: 600 quadros, 232 ms/quadro (4.3 FPS)
+[2/14] MVI_1578_VIS: 505 quadros, 207 ms/quadro (4.8 FPS)
+[3/14] MVI_0790_VIS_OB: 600 quadros, 191 ms/quadro (5.2 FPS)
+[4/14] MVI_1448_VIS_Haze: 600 quadros, 192 ms/quadro (5.2 FPS)
+[5/14] MVI_1474_VIS: 445 quadros, 192 ms/quadro (5.2 FPS)
+[6/14] MVI_1486_VIS: 600 quadros, 190 ms/quadro (5.3 FPS)
+[7/14] MVI_1582_VIS: 540 quadros, 192 ms/quadro (5.2 FPS)
+[8/14] MVI_1612_VIS: 261 quadros, 190 ms/quadro (5.3 FPS)
+[9/14] MVI_1626_VIS: 556 quadros, 187 ms/quadro (5.3 FPS)
+[10/14] MVI_1627_VIS: 600 quadros, 187 ms/quadro (5.3 FPS)
+[11/14] MVI_1640_VIS: 310 quadros, 187 ms/quadro (5.3 FPS)
+[12/14] MVI_1484_VIS: 600 quadros, 192 ms/quadro (5.2 FPS)
+[13/14] MVI_0797_VIS_OB: 600 quadros, 188 ms/quadro (5.3 FPS)
+[14/14] MVI_0799_VIS_OB: 600 quadros, 194 ms/quadro (5.2 FPS)

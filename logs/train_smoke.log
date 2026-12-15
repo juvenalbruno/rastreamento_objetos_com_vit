@@ -1,0 +1,35 @@
+[2026-12-14 23:47:57] [INFO] rf-detr - File /Users/juvenalbruno/.cache/roboflow/models/rf-detr-medium.pth already exists with correct MD5 hash.
+[2026-12-14 23:48:01] [INFO] rf-detr - File /Users/juvenalbruno/.cache/roboflow/models/rf-detr-medium.pth already exists with correct MD5 hash.
+[2026-12-14 23:48:11] [INFO] rf-detr - File /Users/juvenalbruno/.cache/roboflow/models/rf-detr-medium.pth already exists with correct MD5 hash.
+[2026-12-14 23:48:15] [WARNING] rf-detr - Checkpoint has 90 classes but model is configured for 1. The detection head will be re-initialized to 1 classes.
+Using 16bit Automatic Mixed Precision (AMP)
+GPU available: True (mps), used: True
+TPU available: False, using: 0 TPU cores
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+[2026-12-14 23:48:16] [INFO] rf-detr - Building Roboflow train dataset with square resize at resolution 576
+[2026-12-14 23:48:16] [INFO] rf-detr - Using multi-scale training with square resize and scales: [736]
+loading annotations into memory...
+Done (t=0.04s)
+creating index...
+index created!
+[2026-12-14 23:48:16] [INFO] rf-detr - Building Roboflow val dataset with square resize at resolution 576
+[2026-12-14 23:48:16] [INFO] rf-detr - Using multi-scale training with square resize and scales: [736]
+loading annotations into memory...
+Done (t=0.00s)
+creating index...
+index created!
+Loading `train_dataloader` to estimate number of stepping batches.
+┏━━━┳━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━┳━━━━━━━┓
+┃   ┃ Name        ┃ Type         ┃ Params ┃ Mode  ┃ FLOPs ┃
+┡━━━╇━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━╇━━━━━━━┩
+│ 0 │ model       │ LWDETR       │ 33.4 M │ train │     0 │
+│ 1 │ criterion   │ SetCriterion │      0 │ train │     0 │
+│ 2 │ postprocess │ PostProcess  │      0 │ train │     0 │
+└───┴─────────────┴──────────────┴────────┴───────┴───────┘
+Trainable params: 33.4 M                                                        
+Non-trainable params: 0                                                         
+Total params: 33.4 M                                                            
+Total estimated model params size (MB): 133.469                                 
+Modules in train mode: 483                                                      
+Modules in eval mode: 0                                                         
+Total FLOPs: 0                                                                  

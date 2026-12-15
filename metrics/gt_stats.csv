@@ -1,0 +1,41 @@
+seq,frames_trackgt,frames_video,seqLength,ids_vessel,ids_distractor,boxes_vessel,boxes_distractor,boxes_dropped_clip,classes,split
+MVI_0790_VIS_OB,600,600,600,3,0,302,0,0,Boat:1;Vessel/ship:2,val|onboard
+MVI_0797_VIS_OB,600,600,600,2,0,767,0,0,Vessel/ship:2,testfull|onboard
+MVI_0799_VIS_OB,600,600,600,5,0,560,0,0,Speed boat:3;Vessel/ship:2,onboard
+MVI_0801_VIS_OB,600,600,600,3,0,919,0,0,Boat:1;Vessel/ship:2,train
+MVI_1448_VIS_Haze,600,604,600,9,0,5010,0,0,Other:1;Speed boat:3;Vessel/ship:5,test|testfull
+MVI_1451_VIS_Haze,439,439,439,8,0,3235,0,0,Speed boat:1;Vessel/ship:7,train
+MVI_1452_VIS_Haze,340,340,340,5,0,1700,0,0,Sail boat:1;Vessel/ship:4,train
+MVI_1469_VIS,600,600,600,9,1,5141,19,0,Buoy:1;Flying bird/plane:1;Speed boat:2;Vessel/ship:6,val
+MVI_1474_VIS,445,445,445,14,1,6230,444,0,Buoy:3;Ferry:2;Flying bird/plane:1;Other:1;Vessel/ship:8,test|testfull
+MVI_1478_VIS,477,477,477,7,0,2901,0,0,Sail boat:1;Speed boat:2;Vessel/ship:4,train
+MVI_1479_VIS,206,206,206,7,0,1100,0,0,Speed boat:3;Vessel/ship:4,train
+MVI_1481_VIS,409,409,409,8,0,2936,0,0,Buoy:1;Ferry:3;Other:1;Vessel/ship:3,train
+MVI_1482_VIS,454,454,454,6,0,2361,0,0,Ferry:2;Speed boat:2;Vessel/ship:2,train
+MVI_1484_VIS,600,687,600,3,0,1800,0,0,Ferry:1;Vessel/ship:2,testfull
+MVI_1486_VIS,600,629,600,11,0,6423,0,0,Buoy:1;Ferry:2;Other:1;Vessel/ship:7,test|testfull
+MVI_1578_VIS,505,505,505,7,0,3535,0,0,Vessel/ship:7,val
+MVI_1582_VIS,540,540,540,11,0,5940,0,0,Ferry:1;Vessel/ship:10,test|testfull
+MVI_1583_VIS,251,251,251,12,0,2935,0,0,Ferry:1;Speed boat:2;Vessel/ship:9,train
+MVI_1584_VIS,539,539,539,14,0,7166,0,0,Boat:2;Other:1;Speed boat:1;Vessel/ship:10,train
+MVI_1587_VIS,600,600,600,15,0,9000,0,0,Boat:1;Other:1;Vessel/ship:13,train
+MVI_1592_VIS,491,491,491,8,0,3629,0,0,Ferry:1;Kayak:2;Vessel/ship:5,train
+MVI_1609_VIS,505,505,505,19,0,8567,0,0,Ferry:2;Kayak:9;Vessel/ship:8,train
+MVI_1610_VIS,543,543,543,6,0,3166,0,0,Ferry:1;Other:1;Sail boat:1;Speed boat:1;Vessel/ship:2,train
+MVI_1612_VIS,261,261,261,10,0,2514,0,0,Ferry:1;Vessel/ship:9,test|testfull
+MVI_1613_VIS,600,626,600,12,0,5726,0,0,Vessel/ship:12,train
+MVI_1614_VIS,582,582,582,14,0,6573,0,0,Other:6;Speed boat:1;Vessel/ship:7,train
+MVI_1615_VIS,566,566,566,8,0,3843,0,0,Other:1;Sail boat:1;Vessel/ship:6,train
+MVI_1617_VIS,600,600,600,14,0,5940,0,0,Other:1;Vessel/ship:13,train
+MVI_1619_VIS,473,473,473,6,0,2838,0,0,Other:1;Vessel/ship:5,train
+MVI_1620_VIS,502,502,502,6,0,3012,0,0,Other:2;Vessel/ship:4,train
+MVI_1622_VIS,309,309,309,5,0,964,0,0,Ferry:2;Other:1;Vessel/ship:2,train
+MVI_1623_VIS,522,522,522,6,0,3094,0,0,Ferry:1;Other:2;Vessel/ship:3,train
+MVI_1624_VIS,494,494,494,4,0,1976,0,0,Ferry:1;Vessel/ship:3,train
+MVI_1625_VIS,600,995,600,14,0,5581,0,0,Vessel/ship:14,train
+MVI_1626_VIS,556,556,556,13,0,5224,0,0,Other:6;Vessel/ship:7,test|testfull
+MVI_1627_VIS,600,600,600,7,0,4200,0,0,Vessel/ship:7,test|testfull
+MVI_1640_VIS,310,310,310,7,0,2004,0,0,Speed boat:1;Vessel/ship:6,test|testfull
+MVI_1644_VIS,252,252,252,7,0,1764,0,0,Vessel/ship:7,train
+MVI_1645_VIS,535,535,535,6,0,3210,0,0,Vessel/ship:6,train
+MVI_1646_VIS,520,520,520,9,0,4533,0,0,Vessel/ship:9,train

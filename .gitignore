@@ -1,0 +1,19 @@
+# Dataset (baixar do Kaggle; ver README, seção 2)
+data/
+archive.zip
+
+# Pesos do modelo: acima do limite de 100 MB por arquivo do GitHub
+runs/**/*.pth
+runs/**/*.ckpt
+
+# Material de terceiros (direitos autorais): ver referências no README
+artigos/*.pdf
+02_-_Reconhecimento*.pdf
+
+# Caches e arquivos do sistema
+.cache/
+__pycache__/
+*.pyc
+*.part
+._*
+.DS_Store

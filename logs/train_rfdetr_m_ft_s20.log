@@ -1,0 +1,66 @@
+[2026-12-15 00:23:54] [INFO] rf-detr - File /Users/juvenalbruno/.cache/roboflow/models/rf-detr-medium.pth already exists with correct MD5 hash.
+[2026-12-15 00:23:57] [INFO] rf-detr - File /Users/juvenalbruno/.cache/roboflow/models/rf-detr-medium.pth already exists with correct MD5 hash.
+[2026-12-15 00:24:10] [INFO] rf-detr - File /Users/juvenalbruno/.cache/roboflow/models/rf-detr-medium.pth already exists with correct MD5 hash.
+[2026-12-15 00:24:13] [WARNING] rf-detr - Checkpoint has 90 classes but model is configured for 1. The detection head will be re-initialized to 1 classes.
+Using 16bit Automatic Mixed Precision (AMP)
+GPU available: True (mps), used: True
+TPU available: False, using: 0 TPU cores
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+[2026-12-15 00:24:13] [INFO] rf-detr - Building Roboflow train dataset with square resize at resolution 576
+loading annotations into memory...
+Done (t=0.01s)
+creating index...
+index created!
+[2026-12-15 00:24:13] [INFO] rf-detr - Building Roboflow val dataset with square resize at resolution 576
+loading annotations into memory...
+Done (t=0.00s)
+creating index...
+index created!
+Loading `train_dataloader` to estimate number of stepping batches.
+┏━━━┳━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━┳━━━━━━━┓
+┃   ┃ Name        ┃ Type         ┃ Params ┃ Mode  ┃ FLOPs ┃
+┡━━━╇━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━╇━━━━━━━┩
+│ 0 │ model       │ LWDETR       │ 33.4 M │ train │     0 │
+│ 1 │ criterion   │ SetCriterion │      0 │ train │     0 │
+│ 2 │ postprocess │ PostProcess  │      0 │ train │     0 │
+└───┴─────────────┴──────────────┴────────┴───────┴───────┘
+Trainable params: 33.4 M                                                        
+Non-trainable params: 0                                                         
+Total params: 33.4 M                                                            
+Total estimated model params size (MB): 133.469                                 
+Modules in train mode: 483                                                      
+Modules in eval mode: 0                                                         
+Total FLOPs: 0                                                                  
+[2026-12-15 00:48:13] [INFO] rf-detr - Skipping validation-loss computation: compute_val_loss='auto' found no scheduler or callback monitoring 'val/loss', so no 'val/loss' metric is logged this run. Set compute_val_loss=True to log it every validation epoch (for example to read the curve from metrics.csv, TensorBoard, or Weights & Biases).
+            Val [1m([0mema[1m)[0m [1m([0mEpoch [1;36m1[0m/[1;36m3[0m[1m)[0m — Overall Metrics             
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃           mAP            ┃  mAR   ┃         F1 sweep         ┃
+┡━━━━━━━━┯━━━━━━━━┯━━━━━━━━╇━━━━━━━━╇━━━━━━━━┯━━━━━━━━┯━━━━━━━━┩
+│ [1;92m50:95[0m  │   [1;36m50[0m   │   [1;36m75[0m   │  @[1;36m500[0m  │   F1   │  Prec  │ Recall │
+├────────┼────────┼────────┼────────┼────────┼────────┼────────┤
+│ [1;36m0.6087[0m │ [1;36m0.9360[0m │ [1;36m0.6286[0m │ [1;36m0.7389[0m │ [1;36m0.9135[0m │ [1;36m0.9444[0m │ [1;36m0.8845[0m │
+└────────┴────────┴────────┴────────┴────────┴────────┴────────┘
+Metric __rfdetr_effective_map__ improved. New best score: 0.609
+[2026-12-15 00:49:19] [INFO] rf-detr - Best EMA metric improved to 0.6087 (epoch 0)
+            Val [1m([0mema[1m)[0m [1m([0mEpoch [1;36m2[0m/[1;36m3[0m[1m)[0m — Overall Metrics             
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃           mAP            ┃  mAR   ┃         F1 sweep         ┃
+┡━━━━━━━━┯━━━━━━━━┯━━━━━━━━╇━━━━━━━━╇━━━━━━━━┯━━━━━━━━┯━━━━━━━━┩
+│ [1;92m50:95[0m  │   [1;36m50[0m   │   [1;36m75[0m   │  @[1;36m500[0m  │   F1   │  Prec  │ Recall │
+├────────┼────────┼────────┼────────┼────────┼────────┼────────┤
+│ [1;36m0.6125[0m │ [1;36m0.9519[0m │ [1;36m0.6291[0m │ [1;36m0.7228[0m │ [1;36m0.9328[0m │ [1;36m0.9816[0m │ [1;36m0.8887[0m │
+└────────┴────────┴────────┴────────┴────────┴────────┴────────┘
+Metric __rfdetr_effective_map__ improved by 0.004 >= min_delta = 0.001. New best score: 0.613
+[2026-12-15 01:21:19] [INFO] rf-detr - Best EMA metric improved to 0.6125 (epoch 1)
+            Val [1m([0mema[1m)[0m [1m([0mEpoch [1;36m3[0m/[1;36m3[0m[1m)[0m — Overall Metrics             
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃           mAP            ┃  mAR   ┃         F1 sweep         ┃
+┡━━━━━━━━┯━━━━━━━━┯━━━━━━━━╇━━━━━━━━╇━━━━━━━━┯━━━━━━━━┯━━━━━━━━┩
+│ [1;92m50:95[0m  │   [1;36m50[0m   │   [1;36m75[0m   │  @[1;36m500[0m  │   F1   │  Prec  │ Recall │
+├────────┼────────┼────────┼────────┼────────┼────────┼────────┤
+│ [1;36m0.5984[0m │ [1;36m0.9485[0m │ [1;36m0.6058[0m │ [1;36m0.7057[0m │ [1;36m0.9210[0m │ [1;36m0.9892[0m │ [1;36m0.8616[0m │
+└────────┴────────┴────────┴────────┴────────┴────────┴────────┘
+`Trainer.fit` stopped: `max_epochs=3` reached.
+[2026-12-15 01:52:08] [INFO] rf-detr - Best total checkpoint saved from EMA (regular=0.0000, ema=0.6125)
+[2026-12-15 01:52:09] [INFO] rf-detr - Loaded best weights from /Users/juvenalbruno/vit_train/runs/rfdetr_m_ft_s20/checkpoint_best_total.pth into the model.
+treino concluído em 88.1 min -> /Users/juvenalbruno/vit_train/runs/rfdetr_m_ft_s20

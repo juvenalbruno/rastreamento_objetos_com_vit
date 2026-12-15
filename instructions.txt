@@ -1,0 +1,12 @@
+dataset: https://www.kaggle.com/datasets/mmichelli/singapore-maritime-dataset?resource=download
+
+artigos:
+BEWLEY, Alex et al. Simple online and realtime tracking. In: 2016 IEEE international conference on image
+processing (ICIP). Ieee, 2016. p. 3464-3468. https://github.com/abewley/sort
+
+ZHANG, Yifu et al. Bytetrack: Multi-object tracking by associating every detection box. In: European
+conference on computer vision. Cham: Springer Nature Switzerland, 2022. p. 1-21.
+https://github.com/FoundationVision/ByteTrack
+
+AHARON, Nir; ORFAIG, Roy; BOBROVSKY, Ben-Zion. BoT-SORT: Robust Associations Multi-Pedestrian
+Tracking. arXiv:2206.14651, 2022. https://github.com/NirAharon/BoT-SORT

@@ -1,0 +1,211 @@
+== 02:20:28 1) config artigo, detector ajustado
+rfdetr_m_ft__sort__artigo                  val      IoU0.5  HOTA  69.4  DetA  65.3  AssA  76.1  MOTA   77.8  IDF1  78.9  IDSW   27  FP   1029  FN    935
+rfdetr_m_ft__sort__artigo                  test     IoU0.5  HOTA  60.6  DetA  53.8  AssA  72.1  MOTA   61.9  IDF1  71.8  IDSW  118  FP   6026  FN   8166
+rfdetr_m_ft__sort__artigo                  onboard  IoU0.5  HOTA  58.1  DetA  48.9  AssA  69.4  MOTA   41.3  IDF1  68.4  IDSW    4  FP    754  FN    198
+rfdetr_m_ft__sort__artigo                  testfull IoU0.5  HOTA  61.4  DetA  53.3  AssA  74.6  MOTA   59.2  IDF1  71.6  IDSW  119  FP   7994  FN   8245
+  rfdetr_m_ft__sort__artigo: 7417 quadros, rastreador a 6774 FPS (só update)
+rfdetr_m_ft__bytetrack__artigo             val      IoU0.5  HOTA  76.0  DetA  69.0  AssA  85.9  MOTA   82.4  IDF1  91.3  IDSW    0  FP    966  FN    618
+rfdetr_m_ft__bytetrack__artigo             test     IoU0.5  HOTA  63.4  DetA  53.4  AssA  78.6  MOTA   60.0  IDF1  77.4  IDSW   26  FP   6905  FN   8077
+rfdetr_m_ft__bytetrack__artigo             onboard  IoU0.5  HOTA  61.6  DetA  51.5  AssA  74.0  MOTA   45.6  IDF1  76.8  IDSW    0  FP    725  FN    161
+rfdetr_m_ft__bytetrack__artigo             testfull IoU0.5  HOTA  63.9  DetA  53.0  AssA  80.6  MOTA   57.4  IDF1  76.8  IDSW   26  FP   8931  FN   8130
+  rfdetr_m_ft__bytetrack__artigo: 7417 quadros, rastreador a 5639 FPS (só update)
+rfdetr_m_ft__botsort__artigo               val      IoU0.5  HOTA  76.0  DetA  68.9  AssA  86.0  MOTA   82.7  IDF1  91.0  IDSW    4  FP    837  FN    712
+rfdetr_m_ft__botsort__artigo               test     IoU0.5  HOTA  63.9  DetA  54.3  AssA  78.8  MOTA   63.2  IDF1  78.1  IDSW   25  FP   5379  FN   8398
+rfdetr_m_ft__botsort__artigo               onboard  IoU0.5  HOTA  60.0  DetA  52.1  AssA  69.4  MOTA   51.4  IDF1  70.6  IDSW    8  FP    523  FN    261
+rfdetr_m_ft__botsort__artigo               testfull IoU0.5  HOTA  64.4  DetA  53.8  AssA  80.7  MOTA   60.7  IDF1  77.4  IDSW   28  FP   7276  FN   8448
+  rfdetr_m_ft__botsort__artigo: 7417 quadros, rastreador a 3471 FPS (só update)
+CMC: not enough matching points for motion estimation
+CMC: not enough matching points for motion estimation
+CMC: not enough matching points for motion estimation
+rfdetr_m_ft__botsort_cmc__artigo           val      IoU0.5  HOTA  76.2  DetA  69.4  AssA  86.0  MOTA   83.2  IDF1  91.7  IDSW    1  FP    861  FN    643
+rfdetr_m_ft__botsort_cmc__artigo           test     IoU0.5  HOTA  63.9  DetA  54.3  AssA  78.8  MOTA   63.2  IDF1  78.1  IDSW   25  FP   5383  FN   8393
+rfdetr_m_ft__botsort_cmc__artigo           onboard  IoU0.5  HOTA  61.4  DetA  51.4  AssA  73.7  MOTA   46.8  IDF1  76.8  IDSW    1  FP    678  FN    188
+rfdetr_m_ft__botsort_cmc__artigo           testfull IoU0.5  HOTA  64.4  DetA  53.7  AssA  80.8  MOTA   60.5  IDF1  77.5  IDSW   25  FP   7391  FN   8441
+  rfdetr_m_ft__botsort_cmc__artigo: 7417 quadros, rastreador a 115 FPS (só update)
+== 02:22:27 2) calibração na validação
+sort         τ=0.10 buf=  1  HOTA  55.0  MOTA    4.4  IDF1  59.6  IDSW 39
+sort         τ=0.20 buf=  1  HOTA  64.3  MOTA   59.3  IDF1  71.6  IDSW 40
+sort         τ=0.30 buf=  1  HOTA  67.2  MOTA   69.5  IDF1  75.9  IDSW 31
+sort         τ=0.40 buf=  1  HOTA  68.7  MOTA   74.5  IDF1  77.9  IDSW 28
+sort         τ=0.50 buf=  1  HOTA  69.4  MOTA   77.8  IDF1  78.9  IDSW 27
+sort         τ=0.60 buf=  1  HOTA  68.0  MOTA   78.6  IDF1  76.4  IDSW 34
+sort         τ=0.70 buf=  1  HOTA  65.8  MOTA   76.2  IDF1  73.1  IDSW 26
+sort         τ=0.10 buf= 30  HOTA  52.6  MOTA  -10.1  IDF1  55.7  IDSW 46
+sort         τ=0.20 buf= 30  HOTA  65.2  MOTA   56.6  IDF1  74.8  IDSW 43
+sort         τ=0.30 buf= 30  HOTA  68.5  MOTA   68.7  IDF1  79.1  IDSW 19
+sort         τ=0.40 buf= 30  HOTA  70.7  MOTA   74.6  IDF1  83.1  IDSW 10
+sort         τ=0.50 buf= 30  HOTA  72.0  MOTA   77.7  IDF1  84.9  IDSW 7
+sort         τ=0.60 buf= 30  HOTA  73.8  MOTA   79.5  IDF1  88.3  IDSW 11
+sort         τ=0.70 buf= 30  HOTA  73.2  MOTA   77.4  IDF1  88.1  IDSW 1
+bytetrack    τ=0.10 buf= 30  HOTA  57.2  MOTA    8.8  IDF1  63.5  IDSW 41
+bytetrack    τ=0.20 buf= 30  HOTA  60.2  MOTA   28.8  IDF1  67.9  IDSW 28
+bytetrack    τ=0.30 buf= 30  HOTA  63.1  MOTA   42.3  IDF1  71.9  IDSW 13
+bytetrack    τ=0.40 buf= 30  HOTA  67.3  MOTA   58.8  IDF1  78.6  IDSW 4
+bytetrack    τ=0.50 buf= 30  HOTA  72.0  MOTA   72.8  IDF1  85.3  IDSW 1
+bytetrack    τ=0.60 buf= 30  HOTA  76.0  MOTA   82.4  IDF1  91.3  IDSW 0
+bytetrack    τ=0.70 buf= 30  HOTA  72.6  MOTA   72.9  IDF1  86.0  IDSW 0
+bytetrack    τ=0.10 buf= 60  HOTA  57.2  MOTA    8.6  IDF1  63.5  IDSW 41
+bytetrack    τ=0.20 buf= 60  HOTA  60.2  MOTA   28.8  IDF1  67.9  IDSW 28
+bytetrack    τ=0.30 buf= 60  HOTA  63.1  MOTA   42.3  IDF1  71.9  IDSW 13
+bytetrack    τ=0.40 buf= 60  HOTA  67.3  MOTA   58.8  IDF1  78.6  IDSW 4
+bytetrack    τ=0.50 buf= 60  HOTA  72.0  MOTA   72.8  IDF1  85.3  IDSW 1
+bytetrack    τ=0.60 buf= 60  HOTA  76.0  MOTA   82.4  IDF1  91.3  IDSW 0
+bytetrack    τ=0.70 buf= 60  HOTA  72.6  MOTA   72.9  IDF1  86.0  IDSW 0
+botsort      τ=0.10 buf= 30  HOTA  69.0  MOTA   67.9  IDF1  79.8  IDSW 33
+botsort      τ=0.20 buf= 30  HOTA  69.2  MOTA   68.0  IDF1  80.1  IDSW 17
+botsort      τ=0.30 buf= 30  HOTA  69.0  MOTA   67.1  IDF1  80.0  IDSW 20
+botsort      τ=0.40 buf= 30  HOTA  71.8  MOTA   75.8  IDF1  83.9  IDSW 13
+botsort      τ=0.50 buf= 30  HOTA  73.8  MOTA   78.7  IDF1  87.2  IDSW 8
+botsort      τ=0.60 buf= 30  HOTA  76.0  MOTA   82.7  IDF1  91.0  IDSW 4
+botsort      τ=0.70 buf= 30  HOTA  72.8  MOTA   73.7  IDF1  86.4  IDSW 0
+botsort      τ=0.10 buf= 60  HOTA  69.1  MOTA   67.9  IDF1  79.8  IDSW 30
+botsort      τ=0.20 buf= 60  HOTA  69.2  MOTA   67.8  IDF1  80.1  IDSW 17
+botsort      τ=0.30 buf= 60  HOTA  69.0  MOTA   67.0  IDF1  80.0  IDSW 20
+botsort      τ=0.40 buf= 60  HOTA  71.7  MOTA   75.7  IDF1  83.9  IDSW 13
+botsort      τ=0.50 buf= 60  HOTA  73.8  MOTA   78.7  IDF1  87.2  IDSW 8
+botsort      τ=0.60 buf= 60  HOTA  76.0  MOTA   82.7  IDF1  91.0  IDSW 4
+botsort      τ=0.70 buf= 60  HOTA  72.8  MOTA   73.7  IDF1  86.4  IDSW 0
+
+Melhor na validação:
+  sort         τ=0.60 buffer=30  HOTA 73.8
+  bytetrack    τ=0.60 buffer=30  HOTA 76.0
+  botsort      τ=0.60 buffer=30  HOTA 76.0
+== 02:22:56 3) config calibrada no teste (CMC herda a do BoT-SORT)
+rfdetr_m_ft__sort__calibrada               test     IoU0.5  HOTA  62.2  DetA  53.1  AssA  76.3  MOTA   62.8  IDF1  76.6  IDSW   36  FP   4710  FN   9224
+rfdetr_m_ft__sort__calibrada               onboard  IoU0.5  HOTA  60.4  DetA  52.1  AssA  70.4  MOTA   52.2  IDF1  71.9  IDSW    8  FP    521  FN    249
+rfdetr_m_ft__sort__calibrada               testfull IoU0.5  HOTA  62.9  DetA  52.8  AssA  78.4  MOTA   60.3  IDF1  76.1  IDSW   37  FP   6573  FN   9305
+  rfdetr_m_ft__sort__calibrada: 6312 quadros, rastreador a 6203 FPS (só update)
+rfdetr_m_ft__bytetrack__calibrada          test     IoU0.5  HOTA  63.4  DetA  53.4  AssA  78.6  MOTA   60.0  IDF1  77.4  IDSW   26  FP   6905  FN   8077
+rfdetr_m_ft__bytetrack__calibrada          onboard  IoU0.5  HOTA  61.6  DetA  51.5  AssA  74.0  MOTA   45.6  IDF1  76.8  IDSW    0  FP    725  FN    161
+rfdetr_m_ft__bytetrack__calibrada          testfull IoU0.5  HOTA  63.9  DetA  53.0  AssA  80.6  MOTA   57.4  IDF1  76.8  IDSW   26  FP   8931  FN   8130
+  rfdetr_m_ft__bytetrack__calibrada: 6312 quadros, rastreador a 4829 FPS (só update)
+rfdetr_m_ft__botsort__calibrada            test     IoU0.5  HOTA  63.9  DetA  54.3  AssA  78.8  MOTA   63.2  IDF1  78.1  IDSW   25  FP   5379  FN   8398
+rfdetr_m_ft__botsort__calibrada            onboard  IoU0.5  HOTA  60.0  DetA  52.1  AssA  69.4  MOTA   51.4  IDF1  70.6  IDSW    8  FP    523  FN    261
+rfdetr_m_ft__botsort__calibrada            testfull IoU0.5  HOTA  64.4  DetA  53.8  AssA  80.7  MOTA   60.7  IDF1  77.4  IDSW   28  FP   7276  FN   8448
+  rfdetr_m_ft__botsort__calibrada: 6312 quadros, rastreador a 3205 FPS (só update)
+CMC: not enough matching points for motion estimation
+CMC: not enough matching points for motion estimation
+CMC: not enough matching points for motion estimation
+rfdetr_m_ft__botsort_cmc__calibrada        test     IoU0.5  HOTA  63.9  DetA  54.3  AssA  78.8  MOTA   63.2  IDF1  78.1  IDSW   25  FP   5383  FN   8393
+rfdetr_m_ft__botsort_cmc__calibrada        onboard  IoU0.5  HOTA  61.4  DetA  51.4  AssA  73.7  MOTA   46.8  IDF1  76.8  IDSW    1  FP    678  FN    188
+rfdetr_m_ft__botsort_cmc__calibrada        testfull IoU0.5  HOTA  64.4  DetA  53.7  AssA  80.8  MOTA   60.5  IDF1  77.5  IDSW   25  FP   7391  FN   8441
+  rfdetr_m_ft__botsort_cmc__calibrada: 6312 quadros, rastreador a 108 FPS (só update)
+rfdetr_m_zs__sort__calibrada               test     IoU0.5  HOTA  55.5  DetA  44.2  AssA  73.6  MOTA   48.6  IDF1  66.3  IDSW   54  FP   4945  FN  14297
+rfdetr_m_zs__sort__calibrada               onboard  IoU0.5  HOTA  59.7  DetA  47.5  AssA  75.7  MOTA   42.5  IDF1  69.5  IDSW    3  FP    522  FN    412
+rfdetr_m_zs__sort__calibrada               testfull IoU0.5  HOTA  57.0  DetA  44.8  AssA  76.2  MOTA   47.2  IDF1  66.8  IDSW   56  FP   6705  FN  14400
+  rfdetr_m_zs__sort__calibrada: 6312 quadros, rastreador a 6275 FPS (só update)
+rfdetr_m_zs__bytetrack__calibrada          test     IoU0.5  HOTA  57.0  DetA  46.3  AssA  74.2  MOTA   47.5  IDF1  68.0  IDSW   29  FP   7658  FN  12019
+rfdetr_m_zs__bytetrack__calibrada          onboard  IoU0.5  HOTA  58.0  DetA  47.0  AssA  72.4  MOTA   34.5  IDF1  67.0  IDSW    4  FP    727  FN    336
+rfdetr_m_zs__bytetrack__calibrada          testfull IoU0.5  HOTA  58.3  DetA  46.7  AssA  76.8  MOTA   46.2  IDF1  68.3  IDSW   30  FP   9467  FN  12102
+  rfdetr_m_zs__bytetrack__calibrada: 6312 quadros, rastreador a 4502 FPS (só update)
+rfdetr_m_zs__botsort__calibrada            test     IoU0.5  HOTA  56.5  DetA  42.8  AssA  78.2  MOTA   47.6  IDF1  67.3  IDSW   11  FP   4006  FN  15655
+rfdetr_m_zs__botsort__calibrada            onboard  IoU0.5  HOTA  58.8  DetA  48.8  AssA  71.5  MOTA   45.9  IDF1  68.4  IDSW    5  FP    447  FN    429
+rfdetr_m_zs__botsort__calibrada            testfull IoU0.5  HOTA  58.4  DetA  44.3  AssA  80.3  MOTA   48.2  IDF1  68.5  IDSW   14  FP   4976  FN  15782
+  rfdetr_m_zs__botsort__calibrada: 6312 quadros, rastreador a 3601 FPS (só update)
+CMC: not enough matching points for motion estimation
+CMC: not enough matching points for motion estimation
+CMC: not enough matching points for motion estimation
+rfdetr_m_zs__botsort_cmc__calibrada        test     IoU0.5  HOTA  56.5  DetA  42.8  AssA  78.2  MOTA   47.6  IDF1  67.3  IDSW   11  FP   4000  FN  15655
+rfdetr_m_zs__botsort_cmc__calibrada        onboard  IoU0.5  HOTA  61.6  DetA  48.7  AssA  78.4  MOTA   43.7  IDF1  73.1  IDSW    0  FP    534  FN    383
+rfdetr_m_zs__botsort_cmc__calibrada        testfull IoU0.5  HOTA  58.5  DetA  44.2  AssA  80.4  MOTA   48.1  IDF1  68.6  IDSW   11  FP   5044  FN  15754
+  rfdetr_m_zs__botsort_cmc__calibrada: 6312 quadros, rastreador a 104 FPS (só update)
+== 02:26:40 4) mAP na validação COCO (mesmo avaliador para todos)
+[2026-12-15 02:26:44] [INFO] rf-detr - File /Users/juvenalbruno/.cache/roboflow/models/rf-detr-medium.pth already exists with correct MD5 hash.
+[2026-12-15 02:26:45] [INFO] rf-detr - File /Users/juvenalbruno/.cache/roboflow/models/rf-detr-medium.pth already exists with correct MD5 hash.
+[2026-12-15 02:26:47] [WARNING] rf-detr - Model is not optimized for inference. Latency may be higher than expected. Create predictor = native_model.inference(...) and use predictor.predict(...). For a checkpoint, first load native_model = RFDETR.from_checkpoint(...).
+171 imagens em 43s, 33123 detecções
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.586
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.874
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.658
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.001
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.504
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.715
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.087
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.631
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.731
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.081
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.655
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.849
+zero_shot: mAP50-95 0.586  mAP50 0.874  AR100 0.731  -> /Volumes/juvenal_ssd/ViT/metrics/map_val.csv
+[2026-12-15 02:27:36] [WARNING] rf-detr - Checkpoint has 1 classes but model is configured for 90. Using checkpoint class count (1). Pass num_classes=1 to suppress this warning.
+[2026-12-15 02:27:37] [WARNING] rf-detr - Model is not optimized for inference. Latency may be higher than expected. Create predictor = native_model.inference(...) and use predictor.predict(...). For a checkpoint, first load native_model = RFDETR.from_checkpoint(...).
+171 imagens em 49s, 51300 detecções
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.563
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.869
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.605
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.007
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.494
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.681
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.100
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.610
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.691
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.176
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.654
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.764
+bench_80img: mAP50-95 0.563  mAP50 0.869  AR100 0.691  -> /Volumes/juvenal_ssd/ViT/metrics/map_val.csv
+[2026-12-15 02:28:33] [WARNING] rf-detr - Checkpoint has 1 classes but model is configured for 90. Using checkpoint class count (1). Pass num_classes=1 to suppress this warning.
+[2026-12-15 02:28:33] [WARNING] rf-detr - Model is not optimized for inference. Latency may be higher than expected. Create predictor = native_model.inference(...) and use predictor.predict(...). For a checkpoint, first load native_model = RFDETR.from_checkpoint(...).
+171 imagens em 41s, 51300 detecções
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.611
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.947
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.640
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.028
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.578
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.689
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.105
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.656
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.702
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.249
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.680
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.757
+ft_s20_ep2: mAP50-95 0.611  mAP50 0.947  AR100 0.702  -> /Volumes/juvenal_ssd/ViT/metrics/map_val.csv
+[2026-12-15 02:29:19] [WARNING] rf-detr - Checkpoint has 1 classes but model is configured for 90. Using checkpoint class count (1). Pass num_classes=1 to suppress this warning.
+[2026-12-15 02:29:20] [WARNING] rf-detr - Model is not optimized for inference. Latency may be higher than expected. Create predictor = native_model.inference(...) and use predictor.predict(...). For a checkpoint, first load native_model = RFDETR.from_checkpoint(...).
+171 imagens em 41s, 51300 detecções
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.595
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.941
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.603
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.022
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.562
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.674
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.103
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.642
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.684
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.270
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.661
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.736
+ft_s20_ep3: mAP50-95 0.595  mAP50 0.941  AR100 0.684  -> /Volumes/juvenal_ssd/ViT/metrics/map_val.csv
+== 02:30:04 5) ponto intermediário da curva: checkpoint de 80 imagens no teste
+[2026-12-15 02:30:08] [WARNING] rf-detr - Checkpoint has 1 classes but model is configured for 90. Using checkpoint class count (1). Pass num_classes=1 to suppress this warning.
+[2026-12-15 02:30:09] [WARNING] rf-detr - Model is not optimized for inference. Latency may be higher than expected. Create predictor = native_model.inference(...) and use predictor.predict(...). For a checkpoint, first load native_model = RFDETR.from_checkpoint(...).
+[1/11] MVI_1469_VIS: 600 quadros, 272 ms/quadro (3.7 FPS)
+[2/11] MVI_1578_VIS: 505 quadros, 233 ms/quadro (4.3 FPS)
+[3/11] MVI_0790_VIS_OB: 600 quadros, 198 ms/quadro (5.1 FPS)
+[4/11] MVI_1448_VIS_Haze: 600 quadros, 189 ms/quadro (5.3 FPS)
+[5/11] MVI_1474_VIS: 445 quadros, 192 ms/quadro (5.2 FPS)
+[6/11] MVI_1486_VIS: 600 quadros, 222 ms/quadro (4.5 FPS)
+[7/11] MVI_1582_VIS: 540 quadros, 222 ms/quadro (4.5 FPS)
+[8/11] MVI_1612_VIS: 261 quadros, 211 ms/quadro (4.7 FPS)
+[9/11] MVI_1626_VIS: 556 quadros, 209 ms/quadro (4.8 FPS)
+[10/11] MVI_1627_VIS: 600 quadros, 189 ms/quadro (5.3 FPS)
+[11/11] MVI_1640_VIS: 310 quadros, 214 ms/quadro (4.7 FPS)
+bytetrack    τ=0.10 buf= 30  HOTA  58.0  MOTA   31.7  IDF1  62.5  IDSW 57
+bytetrack    τ=0.20 buf= 30  HOTA  63.4  MOTA   51.1  IDF1  71.8  IDSW 26
+bytetrack    τ=0.30 buf= 30  HOTA  65.6  MOTA   55.6  IDF1  73.7  IDSW 28
+bytetrack    τ=0.40 buf= 30  HOTA  68.5  MOTA   63.4  IDF1  78.5  IDSW 14
+bytetrack    τ=0.50 buf= 30  HOTA  69.8  MOTA   64.8  IDF1  80.0  IDSW 5
+bytetrack    τ=0.60 buf= 30  HOTA  69.9  MOTA   66.8  IDF1  79.9  IDSW 4
+bytetrack    τ=0.70 buf= 30  HOTA  53.5  MOTA   33.2  IDF1  51.6  IDSW 0
+bytetrack    τ=0.10 buf= 60  HOTA  57.9  MOTA   31.5  IDF1  62.5  IDSW 59
+bytetrack    τ=0.20 buf= 60  HOTA  63.4  MOTA   51.0  IDF1  71.8  IDSW 26
+bytetrack    τ=0.30 buf= 60  HOTA  65.6  MOTA   55.6  IDF1  73.7  IDSW 28
+bytetrack    τ=0.40 buf= 60  HOTA  68.5  MOTA   63.4  IDF1  78.5  IDSW 14
+bytetrack    τ=0.50 buf= 60  HOTA  69.8  MOTA   64.8  IDF1  80.0  IDSW 5
+bytetrack    τ=0.60 buf= 60  HOTA  69.9  MOTA   66.8  IDF1  79.9  IDSW 4
+bytetrack    τ=0.70 buf= 60  HOTA  53.5  MOTA   33.2  IDF1  51.6  IDSW 0
+
+Melhor na validação:
+  bytetrack    τ=0.60 buffer=30  HOTA 69.9
+rfdetr_m_bench__bytetrack__calibrada       test     IoU0.5  HOTA  54.9  DetA  40.3  AssA  76.8  MOTA   47.9  IDF1  65.4  IDSW   17  FP   2107  FN  17431
+  rfdetr_m_bench__bytetrack__calibrada: 3912 quadros, rastreador a 4928 FPS (só update)
+== 02:53:03 fim

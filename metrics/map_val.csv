@@ -1,0 +1,5 @@
+name,weights,imgs_seen,mAP50_95,mAP50,mAP75,AR100,mAP_small,mAP_medium,mAP_large,n_imgs,n_gt
+zero_shot,coco,0,0.5864,0.8736,0.6581,0.7307,0.0014,0.5037,0.7151,171,961
+bench_80img,../runs/bench_m/checkpoint_best_total.pth,160,0.5630,0.8688,0.6048,0.6911,0.0069,0.4941,0.6812,171,961
+ft_s20_ep2,/Users/juvenalbruno/vit_train/runs/rfdetr_m_ft_s20/checkpoint_best_total.pth,1304,0.6113,0.9474,0.6397,0.7025,0.0285,0.5777,0.6893,171,961
+ft_s20_ep3,/Users/juvenalbruno/vit_train/runs/rfdetr_m_ft_s20/last_ema.pth,1956,0.5949,0.9411,0.6031,0.6837,0.0220,0.5616,0.6738,171,961

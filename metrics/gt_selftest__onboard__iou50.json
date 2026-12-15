@@ -1,0 +1,188 @@
+{
+  "sequences": {
+    "MVI_0790_VIS_OB": {
+      "sequence": "MVI_0790_VIS_OB",
+      "CLEAR": {
+        "MOTA": 1.0,
+        "MOTP": 1.0,
+        "MODA": 1.0,
+        "CLR_Re": 1.0,
+        "CLR_Pr": 1.0,
+        "MTR": 1.0,
+        "PTR": 0.0,
+        "MLR": 0.0,
+        "sMOTA": 1.0,
+        "CLR_TP": 302,
+        "CLR_FN": 0,
+        "CLR_FP": 0,
+        "IDSW": 0,
+        "MT": 3,
+        "PT": 0,
+        "ML": 0,
+        "Frag": 0,
+        "MOTP_sum": 302.0,
+        "CLR_Frames": 600
+      },
+      "HOTA": {
+        "HOTA": 1.0,
+        "DetA": 1.0,
+        "AssA": 1.0,
+        "DetRe": 1.0,
+        "DetPr": 1.0,
+        "AssRe": 1.0,
+        "AssPr": 1.0,
+        "LocA": 1.0,
+        "OWTA": 1.0,
+        "HOTA_TP": 5738,
+        "HOTA_FN": 0,
+        "HOTA_FP": 0
+      },
+      "Identity": {
+        "IDF1": 1.0,
+        "IDR": 1.0,
+        "IDP": 1.0,
+        "IDTP": 302,
+        "IDFN": 0,
+        "IDFP": 0
+      }
+    },
+    "MVI_0797_VIS_OB": {
+      "sequence": "MVI_0797_VIS_OB",
+      "CLEAR": {
+        "MOTA": 1.0,
+        "MOTP": 1.0,
+        "MODA": 1.0,
+        "CLR_Re": 1.0,
+        "CLR_Pr": 1.0,
+        "MTR": 1.0,
+        "PTR": 0.0,
+        "MLR": 0.0,
+        "sMOTA": 1.0,
+        "CLR_TP": 767,
+        "CLR_FN": 0,
+        "CLR_FP": 0,
+        "IDSW": 0,
+        "MT": 2,
+        "PT": 0,
+        "ML": 0,
+        "Frag": 0,
+        "MOTP_sum": 767.0,
+        "CLR_Frames": 600
+      },
+      "HOTA": {
+        "HOTA": 1.0,
+        "DetA": 1.0,
+        "AssA": 1.0,
+        "DetRe": 1.0,
+        "DetPr": 1.0,
+        "AssRe": 1.0,
+        "AssPr": 1.0,
+        "LocA": 1.0,
+        "OWTA": 1.0,
+        "HOTA_TP": 14573,
+        "HOTA_FN": 0,
+        "HOTA_FP": 0
+      },
+      "Identity": {
+        "IDF1": 1.0,
+        "IDR": 1.0,
+        "IDP": 1.0,
+        "IDTP": 767,
+        "IDFN": 0,
+        "IDFP": 0
+      }
+    },
+    "MVI_0799_VIS_OB": {
+      "sequence": "MVI_0799_VIS_OB",
+      "CLEAR": {
+        "MOTA": 1.0,
+        "MOTP": 1.0,
+        "MODA": 1.0,
+        "CLR_Re": 1.0,
+        "CLR_Pr": 1.0,
+        "MTR": 1.0,
+        "PTR": 0.0,
+        "MLR": 0.0,
+        "sMOTA": 1.0,
+        "CLR_TP": 560,
+        "CLR_FN": 0,
+        "CLR_FP": 0,
+        "IDSW": 0,
+        "MT": 5,
+        "PT": 0,
+        "ML": 0,
+        "Frag": 0,
+        "MOTP_sum": 560.0,
+        "CLR_Frames": 600
+      },
+      "HOTA": {
+        "HOTA": 1.0,
+        "DetA": 1.0,
+        "AssA": 1.0,
+        "DetRe": 1.0,
+        "DetPr": 1.0,
+        "AssRe": 1.0,
+        "AssPr": 1.0,
+        "LocA": 1.0,
+        "OWTA": 1.0,
+        "HOTA_TP": 10640,
+        "HOTA_FN": 0,
+        "HOTA_FP": 0
+      },
+      "Identity": {
+        "IDF1": 1.0,
+        "IDR": 1.0,
+        "IDP": 1.0,
+        "IDTP": 560,
+        "IDFN": 0,
+        "IDFP": 0
+      }
+    }
+  },
+  "aggregate": {
+    "sequence": "COMBINED",
+    "CLEAR": {
+      "MOTA": 1.0,
+      "MOTP": 1.0,
+      "MODA": 1.0,
+      "CLR_Re": 1.0,
+      "CLR_Pr": 1.0,
+      "MTR": 1.0,
+      "PTR": 0.0,
+      "MLR": 0.0,
+      "sMOTA": 1.0,
+      "CLR_TP": 1629,
+      "CLR_FN": 0,
+      "CLR_FP": 0,
+      "IDSW": 0,
+      "MT": 10,
+      "PT": 0,
+      "ML": 0,
+      "Frag": 0,
+      "MOTP_sum": 1629.0,
+      "CLR_Frames": 1800
+    },
+    "HOTA": {
+      "HOTA": 1.0,
+      "DetA": 1.0,
+      "AssA": 1.0,
+      "DetRe": 1.0,
+      "DetPr": 1.0,
+      "AssRe": 1.0,
+      "AssPr": 1.0,
+      "LocA": 1.0,
+      "OWTA": 1.0,
+      "HOTA_TP": 30951,
+      "HOTA_FN": 0,
+      "HOTA_FP": 0
+    },
+    "Identity": {
+      "IDF1": 1.0,
+      "IDR": 1.0,
+      "IDP": 1.0,
+      "IDTP": 1629,
+      "IDFN": 0,
+      "IDFP": 0
+    }
+  }
+}
