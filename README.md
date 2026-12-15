@@ -252,14 +252,16 @@ $PY monitor_treino.py
 
 O ganho praticamente satura na 1ª época. Mais épocas, no M1, não compensam o tempo.
 
-#### `08_map_val.py`, `09_figs.py` e `run_ft_pipeline.sh`: curva de treino, figuras e rodada pós-treino
+#### `08_map_val.py`, `09_figs.py`, `10_exemplo_visual.py` e `run_ft_pipeline.sh`: curva de treino, figuras e rodada pós-treino
 - **`08_map_val.py`:** mede o mAP de um checkpoint (ou do zero-shot) nas 171 imagens de validação, sempre com o mesmo avaliador (pycocotools), e grava em `metrics/map_val.csv`.
 - **`09_figs.py`:** lê `summary.csv` e `map_val.csv` e gera as figuras de resultado em `reports/figs/`.
+- **`10_exemplo_visual.py`:** desenha as caixas e os IDs de uma rodada em dois quadros do mesmo vídeo, lado a lado (`reports/figs/exemplo_rastreio.jpg`). Precisa dos vídeos do SMD.
 - **`run_ft_pipeline.sh`:** depois do detector ajustado, roda tudo em sequência: escada de rastreadores (config artigo), calibração, config calibrada no teste, mAP dos checkpoints e o ponto de 80 imagens (~33 min no total).
 
 ```bash
 caffeinate -is bash run_ft_pipeline.sh > ../logs/ft_pipeline.log 2>&1
 $PY 09_figs.py
+$PY 10_exemplo_visual.py --run rfdetr_m_ft__botsort__calibrada --seq MVI_1582_VIS --frames 63 303
 ```
 
 > `trackgt_to_mot.py` é o protótipo original do conversor, mantido só como referência; o que vale é o `01_`.
@@ -372,6 +374,7 @@ Valores da rodada usada no trabalho (os padrões do script estão entre parênte
 | `metrics/gt_stats.csv` | Contagens do gabarito por vídeo. |
 | `metrics/map_val.csv` | mAP de cada checkpoint nas 171 imagens de validação (curva de treino). |
 | `reports/figs/zs_vs_ft_teste.png`, `curva_treino.png` | Figuras de resultado para os slides (geradas pelo `09_figs.py`). |
+| `reports/figs/exemplo_rastreio.jpg` | Exemplo visual do rastreamento no MVI_1582 (gerado pelo `10_exemplo_visual.py`). |
 
 **Nome da rodada:** `<detector>__<rastreador>__<config>`, por exemplo `rfdetr_m_zs__botsort_cmc__artigo`.
 
