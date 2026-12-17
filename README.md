@@ -264,6 +264,17 @@ $PY 09_figs.py
 $PY 10_exemplo_visual.py --run rfdetr_m_ft__botsort__calibrada --seq MVI_1582_VIS --frames 63 303
 ```
 
+#### `11_video_demo.py`: vídeo do ViT aplicado a um vídeo do SMD
+- **Modo ao vivo (`--live`):** carrega o RF-DETR ajustado (`runs/rfdetr_m_ft_s20/checkpoint_best_total.pth`), roda o detector ViT em cada quadro, passa as caixas ao rastreador (configuração calibrada) e grava o vídeo com caixas, IDs, o rastro de 1,5 s de cada navio e um painel com o tempo do detector. ~5 quadros/s no M1: um vídeo de 20 s leva ~3 min.
+- **Modo cache (padrão):** desenha uma rodada já salva em `results/<run>/`, em poucos segundos.
+- **Saída:** `reports/videos/<seq>__<modo>.mp4` (1280×720, H.264, 30 quadros/s), que abre no PowerPoint, no Keynote e no navegador.
+
+```bash
+$PY 11_video_demo.py --live --seq MVI_1582_VIS                          # terra, BoT-SORT
+$PY 11_video_demo.py --live --seq MVI_0799_VIS_OB --tracker botsort_cmc   # a bordo, com CMC
+$PY 11_video_demo.py --run rfdetr_m_ft__botsort__calibrada --seq MVI_1582_VIS
+```
+
 > `trackgt_to_mot.py` é o protótipo original do conversor, mantido só como referência; o que vale é o `01_`.
 
 ### 2.4 Divisão dos dados
@@ -375,6 +386,8 @@ Valores da rodada usada no trabalho (os padrões do script estão entre parênte
 | `metrics/map_val.csv` | mAP de cada checkpoint nas 171 imagens de validação (curva de treino). |
 | `reports/figs/zs_vs_ft_teste.png`, `curva_treino.png` | Figuras de resultado para os slides (geradas pelo `09_figs.py`). |
 | `reports/figs/exemplo_rastreio.jpg` | Exemplo visual do rastreamento no MVI_1582 (gerado pelo `10_exemplo_visual.py`). |
+| `reports/videos/*.mp4` | Vídeos do detector ViT + rastreador aplicados a vídeos do SMD (gerados pelo `11_video_demo.py`). |
+| `apresentacao/Grupo4_ViT_rastreamento_SMD.pptx`, `.pdf` | Apresentação final (19 slides, modelo do Instituto de Computação da UFBA). Os slides 16 e 17 trazem os dois vídeos: no PPTX eles tocam no próprio slide; no PDF o arquivo vai anexado (abre no Adobe Reader) e a imagem do vídeo leva ao MP4 aqui no GitHub. |
 
 **Nome da rodada:** `<detector>__<rastreador>__<config>`, por exemplo `rfdetr_m_zs__botsort_cmc__artigo`.
 

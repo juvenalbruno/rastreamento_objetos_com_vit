@@ -1,0 +1,8 @@
+[2026-12-16 22:57:42] [WARNING] rf-detr - Checkpoint has 1 classes but model is configured for 90. Using checkpoint class count (1). Pass num_classes=1 to suppress this warning.
+[2026-12-16 22:57:42] [WARNING] rf-detr - Model is not optimized for inference. Latency may be higher than expected. Create predictor = native_model.inference(...) and use predictor.predict(...). For a checkpoint, first load native_model = RFDETR.from_checkpoint(...).
+  quadro 100/540 (17 s)
+  quadro 200/540 (33 s)
+  quadro 300/540 (49 s)
+  quadro 400/540 (65 s)
+  quadro 500/540 (82 s)
+/Volumes/juvenal_ssd/ViT/reports/videos/MVI_1582_VIS__vivo_botsort.mp4: 540 quadros, 15 IDs, 98 s no total, detector 123 ms/quadro

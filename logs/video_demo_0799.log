@@ -1,0 +1,12 @@
+[2026-12-16 22:59:24] [WARNING] rf-detr - Checkpoint has 1 classes but model is configured for 90. Using checkpoint class count (1). Pass num_classes=1 to suppress this warning.
+[2026-12-16 22:59:25] [WARNING] rf-detr - Model is not optimized for inference. Latency may be higher than expected. Create predictor = native_model.inference(...) and use predictor.predict(...). For a checkpoint, first load native_model = RFDETR.from_checkpoint(...).
+CMC: not enough matching points for motion estimation
+CMC: not enough matching points for motion estimation
+CMC: not enough matching points for motion estimation
+  quadro 100/600 (17 s)
+  quadro 200/600 (34 s)
+  quadro 300/600 (49 s)
+  quadro 400/600 (65 s)
+  quadro 500/600 (82 s)
+  quadro 600/600 (98 s)
+/Volumes/juvenal_ssd/ViT/reports/videos/MVI_0799_VIS_OB__vivo_botsort_cmc.mp4: 600 quadros, 5 IDs, 113 s no total, detector 120 ms/quadro
