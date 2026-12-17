@@ -388,6 +388,7 @@ Valores da rodada usada no trabalho (os padrões do script estão entre parênte
 | `reports/figs/exemplo_rastreio.jpg` | Exemplo visual do rastreamento no MVI_1582 (gerado pelo `10_exemplo_visual.py`). |
 | `reports/videos/*.mp4` | Vídeos do detector ViT + rastreador aplicados a vídeos do SMD (gerados pelo `11_video_demo.py`). |
 | `apresentacao/Grupo4_ViT_rastreamento_SMD.pptx`, `.pdf` | Apresentação final (19 slides, modelo do Instituto de Computação da UFBA). Os slides 16 e 17 trazem os dois vídeos: no PPTX eles tocam no próprio slide; no PDF o arquivo vai anexado (abre no Adobe Reader) e a imagem do vídeo leva ao MP4 aqui no GitHub. |
+| `apresentacao/Grupo4_ViT_rastreamento_SMD_resumida.pptx`, `.pdf` | Versão resumida (12 slides): introdução, objetivos, metodologia (com as tabelas de parâmetros do ViT e do Transformer), resultados (com o significado de cada métrica e o vídeo em terra) e conclusão. |
 
 **Nome da rodada:** `<detector>__<rastreador>__<config>`, por exemplo `rfdetr_m_zs__botsort_cmc__artigo`.
 
